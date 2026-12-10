@@ -1,5 +1,16 @@
 ## Hi there 👋
 
+## My Projects
+
+### SQL Project
+**Status:** Coming Soon 🚧
+
+### Capstone Project
+**Status:** Coming Soon 🚧
+
+### Excel Project
+**Status:** Coming Soon 🚧
+
 <!--
 **vanessa7878/vanessa7878** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
